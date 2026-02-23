@@ -31,32 +31,6 @@ index.html         → Aplicación web autocontenida (datos embebidos en JSON)
 
 El resultado es un único fichero HTML sin dependencias locales (las librerías se cargan por CDN).
 
-## Stack técnico
-
-**Procesamiento:** Python 3.12, CSV, XML (RDF)
-**Frontend:** Leaflet 1.9, Chart.js 4, MarkerCluster, vanilla JS
-**Despliegue:** GitHub Actions → GitHub Pages
-
-## Desarrollo
-
-```bash
-# Instalar dependencias (requiere uv)
-uv sync
-
-# Descargar datos desde datos.madrid.es
-uv run python download_data.py
-
-# Generar index.html
-uv run python preprocess.py
-
-# Servir localmente
-python -m http.server
-```
-
-## Despliegue
-
-Cada push a `main` ejecuta el workflow de GitHub Actions que regenera `index.html` y lo publica en GitHub Pages.
-
 ## Licencia
 
 Datos: [Portal de datos abiertos del Ayuntamiento de Madrid](https://datos.madrid.es)
