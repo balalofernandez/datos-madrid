@@ -3,26 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mapa de Movilidad de Madrid — Peatones, Bicicletas y Tr&aacute;fico (2018–2025)</title>
-<meta name="description" content="Panel interactivo con mapa de sensores de movilidad en Madrid: conteos mensuales de peatones, bicicletas y tr&aacute;fico rodado con datos abiertos del Ayuntamiento de Madrid (2018–2025).">
-<meta name="keywords" content="Madrid, movilidad, peatones, bicicletas, tr&aacute;fico, mapa interactivo, datos abiertos, sensores, aforos, Ayuntamiento de Madrid">
+<title>Cu&aacute;nta gente pasa por cada calle de Madrid — Mapa de aforo peatonal, bicicletas y tr&aacute;fico</title>
+<meta name="description" content="Descubre cu&aacute;nta gente pasa por las calles y zonas de Madrid. Mapa interactivo con datos reales de aforo: peatones, bicicletas y veh&iacute;culos por calle, mes y a&ntilde;o (2018–2025). Datos abiertos del Ayuntamiento.">
+<meta name="keywords" content="cu&aacute;nta gente pasa por Gran V&iacute;a Madrid, aforo peatonal Madrid, calles m&aacute;s transitadas Madrid, tr&aacute;nsito de personas Madrid, conteo peatones Madrid, zonas m&aacute;s concurridas Madrid, bicicletas por calle Madrid, tr&aacute;fico calles Madrid, mapa peatones Madrid, aforo calles Madrid">
 <meta name="author" content="datos-madrid">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://datos-madrid.github.io/datos-madrid/">
-<meta property="og:title" content="Mapa de Movilidad de Madrid — Peatones, Bicicletas y Tr&aacute;fico">
-<meta property="og:description" content="Explora 247 sensores de movilidad en Madrid con conteos mensuales de peatones, bicicletas y tr&aacute;fico rodado (2018–2025). Datos abiertos del Ayuntamiento.">
+<link rel="canonical" href="https://balalofernandez.github.io/datos-madrid/">
+<meta property="og:title" content="&iquest;Cu&aacute;nta gente pasa por cada calle de Madrid?">
+<meta property="og:description" content="Mapa interactivo con datos reales de aforo: cu&aacute;ntos peatones, bicicletas y veh&iacute;culos pasan por cada calle de Madrid, mes a mes (2018–2025).">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://balalofernandez.github.io/datos-madrid/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mapa de Movilidad de Madrid">
-<meta name="twitter:description" content="Panel interactivo con 247 sensores de movilidad: peatones, bicicletas y tr&aacute;fico en Madrid (2018–2025).">
+<meta name="twitter:title" content="Cu&aacute;nta gente pasa por cada calle de Madrid">
+<meta name="twitter:description" content="Mapa con datos reales de aforo peatonal, bicicletas y tr&aacute;fico en las calles de Madrid (2018–2025).">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Mapa de Movilidad de Madrid",
-  "description": "Panel interactivo con mapa de sensores de movilidad urbana en Madrid: peatones, bicicletas y tr\u00e1fico rodado (2018\u20132025).",
-  "url": "https://datos-madrid.github.io/datos-madrid/",
+  "name": "\u00bfCu\u00e1nta gente pasa por cada calle de Madrid?",
+  "description": "Mapa interactivo con datos reales de aforo peatonal, bicicletas y tr\u00e1fico en las calles de Madrid. Consulta cu\u00e1ntas personas, bicis y veh\u00edculos pasan por cada zona, mes a mes (2018\u20132025).",
+  "url": "https://balalofernandez.github.io/datos-madrid/",
   "applicationCategory": "DataVisualization",
   "operatingSystem": "Web",
   "inLanguage": "es",
@@ -34,8 +35,8 @@
   },
   "about": {
     "@type": "Dataset",
-    "name": "Aforos de movilidad urbana de Madrid",
-    "description": "Conteos mensuales agregados de peatones, bicicletas y tr\u00e1fico rodado en la ciudad de Madrid.",
+    "name": "Aforos de peatones, bicicletas y tr\u00e1fico en calles de Madrid",
+    "description": "Datos mensuales de cu\u00e1nta gente, bicicletas y veh\u00edculos pasan por las principales calles y zonas de Madrid.",
     "temporalCoverage": "2018/2025",
     "spatialCoverage": {
       "@type": "Place",
@@ -148,7 +149,7 @@
 <body>
 
 <header id="header">
-  <h1>Madrid &mdash; Datos de Movilidad</h1>
+  <h1>&iquest;Cu&aacute;nta gente pasa por las calles de Madrid?</h1>
   <div class="stats" id="stats" aria-live="polite"></div>
 </header>
 
@@ -161,37 +162,37 @@
       <input type="checkbox" checked data-cat="bicicletas" aria-label="Mostrar bicicletas"><span class="cat-dot" style="border-color:#2a9d8f"></span> Bicicletas
     </label>
     <label class="cat-toggle" style="--cat-color:#e76f51">
-      <input type="checkbox" data-cat="trafico" aria-label="Mostrar tr&aacute;fico"><span class="cat-dot" style="border-color:#e76f51"></span> Tr&aacute;fico
+      <input type="checkbox" data-cat="trafico" aria-label="Mostrar veh&iacute;culos"><span class="cat-dot" style="border-color:#e76f51"></span> Veh&iacute;culos
     </label>
   </div>
   <div class="year-pills" id="year-pills" role="group" aria-label="Selecci&oacute;n de a&ntilde;o"></div>
 </nav>
 
 <main id="main">
-  <div id="map" role="application" aria-label="Mapa interactivo de sensores de movilidad en Madrid"></div>
-  <aside id="panel" aria-label="Detalles del sensor">
+  <div id="map" role="application" aria-label="Mapa de aforo peatonal y tr&aacute;fico en calles de Madrid"></div>
+  <aside id="panel" aria-label="Datos de aforo del punto seleccionado">
     <div class="panel-header" id="panel-header">
       <h2 id="panel-title">Sensor</h2>
       <button class="close-btn" id="close-panel" aria-label="Cerrar panel">&times;</button>
     </div>
     <div class="panel-body">
-      <div class="info-row"><label>Identificador</label><div class="value" id="info-id"></div></div>
-      <div class="info-row"><label>Direcci&oacute;n</label><div class="value" id="info-address"></div></div>
+      <div class="info-row"><label>Punto de medici&oacute;n</label><div class="value" id="info-id"></div></div>
+      <div class="info-row"><label>Calle / ubicaci&oacute;n</label><div class="value" id="info-address"></div></div>
       <div class="info-row"><label>Distrito</label><div class="value" id="info-district"></div></div>
       <div class="info-row"><label>A&ntilde;os con datos</label><div class="value small" id="info-years"></div></div>
-      <div class="section-title" id="section-counts">Conteos mensuales</div>
-      <table class="month-table" aria-label="Conteos mensuales del sensor">
+      <div class="section-title" id="section-counts">&iquest;Cu&aacute;nta gente pasa al mes?</div>
+      <table class="month-table" aria-label="Aforo mensual en este punto">
         <thead><tr><th>Mes</th><th style="text-align:right">Total</th></tr></thead>
         <tbody id="month-tbody"></tbody>
       </table>
-      <div class="section-title" id="section-chart">Evoluci&oacute;n mensual</div>
-      <div class="chart-container"><canvas id="month-chart" aria-label="Gr&aacute;fico de evoluci&oacute;n mensual"></canvas></div>
+      <div class="section-title" id="section-chart">Evoluci&oacute;n en el tiempo</div>
+      <div class="chart-container"><canvas id="month-chart" aria-label="Gr&aacute;fico de evoluci&oacute;n del aforo en el tiempo"></canvas></div>
     </div>
   </aside>
   <noscript>
     <p style="padding:2rem;text-align:center;font-size:1.1rem;">
-      Este panel interactivo requiere JavaScript para funcionar.
-      Por favor, act&iacute;valo en tu navegador para ver el mapa de movilidad de Madrid.
+      Este mapa interactivo requiere JavaScript para funcionar.
+      Activa JavaScript en tu navegador para consultar cu&aacute;nta gente pasa por las calles de Madrid.
     </p>
   </noscript>
 </main>
@@ -210,7 +211,7 @@
   const CATS = {
     peatones:   { color: '#457b9d', panelBg: '#1a3a5c', label: 'Peatones' },
     bicicletas: { color: '#2a9d8f', panelBg: '#1a4a3c', label: 'Bicicletas' },
-    trafico:    { color: '#e76f51', panelBg: '#5c2a1a', label: 'Tráfico' }
+    trafico:    { color: '#e76f51', panelBg: '#5c2a1a', label: 'Vehículos' }
   };
   const MES = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
   const MES_FULL = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
@@ -501,16 +502,16 @@
       }
     }
 
-    const label = activeCats.length === 1 ? CATS[activeCats[0]].label.toLowerCase() : 'conteos';
+    const label = activeCats.length === 1 ? CATS[activeCats[0]].label.toLowerCase() : 'personas, bicis y veh\u00edculos';
     document.getElementById('stats').innerHTML =
-      '<span class="n-sensors">' + fmt(sensors) + '</span> sensores &middot; ' +
-      '<span class="n-count">' + fmt(total) + '</span> ' + label + ' en total' +
-      (selectedYear !== 'todos' ? ' (' + selectedYear + ')' : '');
+      '<span class="n-sensors">' + fmt(sensors) + '</span> puntos de aforo &middot; ' +
+      '<span class="n-count">' + fmt(total) + '</span> ' + label + ' registrados' +
+      (selectedYear !== 'todos' ? ' en ' + selectedYear : '');
   }
 
   updateStats();
 })();
 </script>
-<!-- Fuente de datos: Portal de datos abiertos del Ayuntamiento de Madrid — https://datos.madrid.es -->
+<!-- Datos de aforo: Portal de datos abiertos del Ayuntamiento de Madrid — https://datos.madrid.es -->
 </body>
 </html>
