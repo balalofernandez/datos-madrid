@@ -1,0 +1,18 @@
+{
+  "name": "¿Cuánta gente pasa por las calles de Madrid?",
+  "short_name": "Aforo Madrid",
+  "description": "Mapa interactivo con datos reales de aforo peatonal, bicicletas y vehículos en las calles de Madrid (2018–2025).",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

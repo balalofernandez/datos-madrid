@@ -337,6 +337,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1a1a2e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23457b9d'/><g fill='%23fff'><circle cx='32' cy='18' r='6'/><path d='M24 28h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V44h-4a2 2 0 0 1-2-2V30a2 2 0 0 1 2-2z'/></g></svg>" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
 <title>Cu&aacute;nta gente pasa por cada calle de Madrid — Mapa de aforo peatonal, bicicletas y tr&aacute;fico</title>
 <meta name="description" content="Descubre cu&aacute;nta gente pasa por las calles y zonas de Madrid. Mapa interactivo con datos reales de aforo: peatones, bicicletas y veh&iacute;culos por calle, mes y a&ntilde;o (2018–2025). Datos abiertos del Ayuntamiento.">
 <meta name="keywords" content="cu&aacute;nta gente pasa por Gran V&iacute;a Madrid, aforo peatonal Madrid, calles m&aacute;s transitadas Madrid, tr&aacute;nsito de personas Madrid, conteo peatones Madrid, zonas m&aacute;s concurridas Madrid, bicicletas por calle Madrid, tr&aacute;fico calles Madrid, mapa peatones Madrid, aforo calles Madrid">
