@@ -342,12 +342,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <meta name="keywords" content="cu&aacute;nta gente pasa por Gran V&iacute;a Madrid, aforo peatonal Madrid, calles m&aacute;s transitadas Madrid, tr&aacute;nsito de personas Madrid, conteo peatones Madrid, zonas m&aacute;s concurridas Madrid, bicicletas por calle Madrid, tr&aacute;fico calles Madrid, mapa peatones Madrid, aforo calles Madrid">
 <meta name="author" content="datos-madrid">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://balalofernandez.github.io/datos-madrid/">
+<link rel="canonical" href="https://balalofernandez.github.io/cuanta-gente-pasa-por-madrid/">
 <meta property="og:title" content="&iquest;Cu&aacute;nta gente pasa por cada calle de Madrid?">
 <meta property="og:description" content="Mapa interactivo con datos reales de aforo: cu&aacute;ntos peatones, bicicletas y veh&iacute;culos pasan por cada calle de Madrid, mes a mes (2018–2025).">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:url" content="https://balalofernandez.github.io/datos-madrid/">
+<meta property="og:url" content="https://balalofernandez.github.io/cuanta-gente-pasa-por-madrid/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cu&aacute;nta gente pasa por cada calle de Madrid">
 <meta name="twitter:description" content="Mapa con datos reales de aforo peatonal, bicicletas y tr&aacute;fico en las calles de Madrid (2018–2025).">
@@ -357,7 +357,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   "@type": "WebApplication",
   "name": "\u00bfCu\u00e1nta gente pasa por cada calle de Madrid?",
   "description": "Mapa interactivo con datos reales de aforo peatonal, bicicletas y tr\u00e1fico en las calles de Madrid. Consulta cu\u00e1ntas personas, bicis y veh\u00edculos pasan por cada zona, mes a mes (2018\u20132025).",
-  "url": "https://balalofernandez.github.io/datos-madrid/",
+  "url": "https://balalofernandez.github.io/cuanta-gente-pasa-por-madrid/",
   "applicationCategory": "DataVisualization",
   "operatingSystem": "Web",
   "inLanguage": "es",
